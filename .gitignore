@@ -5,3 +5,4 @@ last_run_prepared_llama31_prompt_recovery/
 qlora_out_llama31_prompt_recovery/**/
 qlora_out_llama31_prompt_recovery/*.* 
 !qlora_out_llama31_prompt_recovery/*.* 
+qlora_out_llama31_prompt_recovery/adapter_model.safetensors
